@@ -7,6 +7,20 @@
     <language>de</language>
     <!-- RELEASES -->
     <item>
+      <title>Version 1.0.16</title>
+      <pubDate>Sun, 06 Dec 2026 11:07:39 +0000</pubDate>
+      <sparkle:version>140</sparkle:version>
+      <sparkle:shortVersionString>1.0.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Behoben</h3>
+<ul>
+<li>Event-Detail im Tag-Panel: Feld, Spielerfeld und Knöpfe reagieren wieder dort, wo man klickt. Die Leiste ist jetzt eine normale Spalte neben dem Panel (vorher lagen die Klickflächen teils versetzt)</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/ruby919191/synadata-desktop-updates/releases/download/v1.0.16/Synadata-Desktop-1.0.16.dmg" type="application/octet-stream" sparkle:edSignature="dLu+LKBjADI9e+uPnwGrLLdnS8D5NQm409RISqyOg3LzOci+727TDw94K2EdsvVR3GrBP8gQrvXOa9yJNbf5Dg==" length="10768378" />
+    </item>
+    <item>
       <title>Version 1.0.15</title>
       <pubDate>Sun, 06 Dec 2026 10:56:59 +0000</pubDate>
       <sparkle:version>137</sparkle:version>
