@@ -7,6 +7,28 @@
     <language>de</language>
     <!-- RELEASES -->
     <item>
+      <title>Version 1.0.14</title>
+      <pubDate>Sun, 06 Dec 2026 10:24:49 +0000</pubDate>
+      <sparkle:version>134</sparkle:version>
+      <sparkle:shortVersionString>1.0.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Neu</h3>
+<ul>
+<li>„Zu taggen“ (WM 2026): Beim Öffnen eines Spiels kommen die Tore, Strafen und Über-/Unterzahl-Fenster aus dem IFF-Ticker automatisch als Tags mit, auf die Spieluhr im Video gelegt (Label „Quelle: IFF-Ticker“). Die bekannten Spieler stehen gleich in der Aufstellung</li>
+<li>Beim Hochladen geht die Aufstellung mit ins Spiel</li>
+<li>Spiegel-Events: Ein Tag setzt automatisch das Gegenstück für das andere Team. Zone-Exit ↔ Nachsetzen, Pressing ↔ Auslösung gg. Pressing, Off. Transition ↔ Def. Transition. Zone-Entry hat kein Gegenstück</li>
+</ul>
+<h3>Verbessert</h3>
+<ul>
+<li>Die Event-Details öffnen sich von selbst, sobald ein Tag gesetzt ist</li>
+<li>Ein Tag per Tastenkürzel lässt den Knopf im Panel kurz blinken, damit man sieht, dass er gesetzt wurde</li>
+<li>„Zu taggen“ öffnet nach dem Doppelklick Video und Tag-Panel und schliesst die Liste</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/ruby919191/synadata-desktop-updates/releases/download/v1.0.14/Synadata-Desktop-1.0.14.dmg" type="application/octet-stream" sparkle:edSignature="5+5VX6Whi8Co+ry0vQ3KmeFtu3LZMcRSQc5heQFpj1jBzbZWKldT99XSEsyMmq08ULBokjW/MFs076ZtBwkbBw==" length="10762777" />
+    </item>
+    <item>
       <title>Version 1.0.13</title>
       <pubDate>Sun, 06 Dec 2026 08:35:00 +0000</pubDate>
       <sparkle:version>131</sparkle:version>
