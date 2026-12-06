@@ -7,6 +7,21 @@
     <language>de</language>
     <!-- RELEASES -->
     <item>
+      <title>Version 1.0.13</title>
+      <pubDate>Sun, 06 Dec 2026 08:35:00 +0000</pubDate>
+      <sparkle:version>131</sparkle:version>
+      <sparkle:shortVersionString>1.0.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Neu</h3>
+<ul>
+<li>Synadata › „Zu taggen“ (nur Admin): Videos, die schon in Synadata liegen, aber noch kein Spiel sind (zum Beispiel die WM 2026). Doppelklick streamt das Spiel sofort, getaggt wird wie gewohnt lokal</li>
+<li>„Zu Synadata hochladen“ legt für ein solches Video das Spiel ohne automatische Auswertung an und überträgt die Tags. Das Video wird nicht noch einmal hochgeladen; danach steht das Spiel unter „Spiele“</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/ruby919191/synadata-desktop-updates/releases/download/v1.0.13/Synadata-Desktop-1.0.13.dmg" type="application/octet-stream" sparkle:edSignature="KLBHoWv5ABUshNKO/0+sKMjui8i7H/6P9gXY4gn6TUKBUnfmDJsR+b7L27a+TAnAh/WwOesTsLpzZMM7b6SqAQ==" length="10714323" />
+    </item>
+    <item>
       <title>Version 1.0.12</title>
       <pubDate>Fri, 27 Nov 2026 16:44:59 +0000</pubDate>
       <sparkle:version>128</sparkle:version>
