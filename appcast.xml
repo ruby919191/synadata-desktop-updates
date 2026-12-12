@@ -7,6 +7,27 @@
     <language>de</language>
     <!-- RELEASES -->
     <item>
+      <title>Version 1.0.17</title>
+      <pubDate>Sat, 12 Dec 2026 13:14:20 +0000</pubDate>
+      <sparkle:version>143</sparkle:version>
+      <sparkle:shortVersionString>1.0.17</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Neu</h3>
+<ul>
+<li>Labeln (⌘L oder dritter Knopf oben im Tag-Panel): bestehende Events nachtaggen. Event in der Timeline anklicken (oder mehrere) und Tag-Knöpfe bzw. Kürzel drücken. Der Tag landet genau dort, ein zweiter Druck nimmt ihn wieder weg. Tags, die das Event schon hat, leuchten im Panel</li>
+<li>Im Modus Labeln erzeugen Kategorie-Knöpfe keine Events: Ein Klick wählt die Kategorie und spielt den ersten Clip ab. ↩︎ oder Tab springt zum nächsten Clip</li>
+<li>Leiste über der Timeline: Fortschritt („12 / 40 fertig“), Pflicht-Gruppen pro Kategorie (z. B. Ausgang und Linie), „Nur offene“ überspringt fertige Clips, „Auto-weiter“ springt nach dem letzten Pflicht-Tag von selbst weiter</li>
+</ul>
+<h3>Behoben</h3>
+<ul>
+<li>Coden: Ein Tag-Knopf setzte den Tag immer an das zuletzt gecodete Event, auch wenn man vorher ein anderes Event in der Timeline angeklickt hatte. Jetzt geht er an das angeklickte, solange danach kein neues Event entstanden ist</li>
+<li>„Zu taggen“: Ändert sich der IFF-Ticker, gingen eigene Tags, Notizen und Orte an Ticker-Events (Tore, Strafen, Floorballscanner-Schüsse) beim nächsten Öffnen verloren. Sie wandern jetzt auf das neue Ticker-Event mit</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/ruby919191/synadata-desktop-updates/releases/download/v1.0.17/Synadata-Desktop-1.0.17.dmg" type="application/octet-stream" sparkle:edSignature="rlKMxyDNDL4ut6cDhzseUf/PAdQJ4AV1N2k+lJXpz9hGut/VMi7Y75OVutRr5+YzMEwMv6W33eHxLztE+vKICg==" length="10889634" />
+    </item>
+    <item>
       <title>Version 1.0.16</title>
       <pubDate>Sun, 06 Dec 2026 11:07:39 +0000</pubDate>
       <sparkle:version>140</sparkle:version>
