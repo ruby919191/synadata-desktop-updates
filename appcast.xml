@@ -7,6 +7,26 @@
     <language>de</language>
     <!-- RELEASES -->
     <item>
+      <title>Version 1.0.18</title>
+      <pubDate>Fri, 18 Dec 2026 09:56:29 +0000</pubDate>
+      <sparkle:version>160</sparkle:version>
+      <sparkle:shortVersionString>1.0.18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Neu</h3>
+<ul>
+<li>Zu Synadata hochladen: Liga „U21 A“. Vereine, die in der U21 spielen, starten gleich damit</li>
+<li>Vereine ohne automatische Auswertung sehen den Schalter dafür nicht mehr. Ihr Spiel ist nach dem Hochladen sofort zum Taggen bereit</li>
+<li>Der Clip zeigt alle Labels eines Events aus Synadata. Beim erneuten Laden kommen fehlende Zusatzlabels dazu (nur Mac)</li>
+</ul>
+<h3>Behoben</h3>
+<ul>
+<li>„Aktualisieren“ und „Tags aus Synadata laden“ übernehmen jetzt auch den Review-Stand. Vorher konnten bestätigte Events nach dem Abschliessen aus der Timeline verschwinden</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/ruby919191/synadata-desktop-updates/releases/download/v1.0.18/Synadata-Desktop-1.0.18.dmg" type="application/octet-stream" sparkle:edSignature="z1WrEJl/50DlZFA7MAIWFZOP9x6PlwmrvVs1mstl4O73niVnvrZ4cLhqKq6u1udeOss1DmOd1QRkldjfTQGLDQ==" length="10933604" />
+    </item>
+    <item>
       <title>Version 1.0.17</title>
       <pubDate>Sat, 12 Dec 2026 13:14:20 +0000</pubDate>
       <sparkle:version>143</sparkle:version>
