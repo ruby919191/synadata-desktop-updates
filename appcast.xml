@@ -7,6 +7,25 @@
     <language>de</language>
     <!-- RELEASES -->
     <item>
+      <title>Version 1.0.19</title>
+      <pubDate>Sat, 19 Dec 2026 17:38:21 +0000</pubDate>
+      <sparkle:version>164</sparkle:version>
+      <sparkle:shortVersionString>1.0.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Behoben</h3>
+<ul>
+<li>Gestreamte Videos: Antwortet der Videospeicher kurz nicht, versucht es die App bis zu sechsmal von selbst. Vorher blieb das Bild schwarz, bis man das Spiel neu öffnete</li>
+<li>Über dem Bild steht jetzt „Video lädt …“ und, wenn es nicht klappt, der Grund mit „Nochmals versuchen“</li>
+<li>Fällt ein Stream mitten im Spiel aus, geht es an derselben Stelle weiter</li>
+<li>Springen zu einem Clip wartet, bis das Video da ist. Bisher ging der Sprung nach 6 Sekunden verloren oder landete im vorher geöffneten Video (nur Mac)</li>
+<li>Tags werden auch gesichert, wenn das gestreamte Video noch nicht geladen ist (nur Mac)</li>
+<li>Beim Erneuern des Video-Links nach 5 Stunden bleiben zusätzliche Kameras erhalten (nur Mac)</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/ruby919191/synadata-desktop-updates/releases/download/v1.0.19/Synadata-Desktop-1.0.19.dmg" type="application/octet-stream" sparkle:edSignature="afjLBt3Fvw5rjMilFRyFVpOpLAU4QNdA0V9rMNBBZ+gx64VW1RhYjHCzhirnhAYxqTE8kUdTXw34PNS1Oq6QBA==" length="11033307" />
+    </item>
+    <item>
       <title>Version 1.0.18</title>
       <pubDate>Fri, 18 Dec 2026 09:56:29 +0000</pubDate>
       <sparkle:version>160</sparkle:version>
