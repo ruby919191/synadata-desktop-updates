@@ -7,6 +7,28 @@
     <language>de</language>
     <!-- RELEASES -->
     <item>
+      <title>Version 1.0.21</title>
+      <pubDate>Wed, 30 Dec 2026 12:18:22 +0000</pubDate>
+      <sparkle:version>175</sparkle:version>
+      <sparkle:shortVersionString>1.0.21</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Neu</h3>
+<ul>
+<li>Fenster „Wiedergabe“: Spulleiste unter dem Video. Klicken springt, Ziehen zeigt das Bild sofort. Mit ⇧← und ⇧→ geht es 5 Sekunden zurück oder vor</li>
+<li>Fenster „Wiedergabe“: Clips verlängern und kürzen. An Anfang und Ende des Clips sind Griffe, links und rechts davon siehst du etwas mehr vom Spiel. Events aus deinen Paketen werden dabei geändert. Synadata-Events ändern sich nur, wenn „Bearbeiten“ eingeschaltet ist. Sonst gilt die neue Länge fürs Abspielen, den Film-Export und neue Sammlungen, bis du die App schliesst, und „Zurücksetzen“ macht sie rückgängig</li>
+<li>Fenster „Wiedergabe“: Bei mehreren Clips steht rechts eine Liste. Klicken springt zum Clip, der Knopf „1 von 4“ blendet sie ein und aus</li>
+<li>Fenster „Wiedergabe“: Die Tags des laufenden Clips stehen unter dem Video</li>
+<li>Die App zählt, wie oft sie gestartet wird und wie oft Spiele geöffnet, Suchen, Exporte und Präsentationen gebraucht werden, und meldet das an Synadata. So sehen wir, was euch hilft. Suchtexte, Dateinamen, Titel und Spielernamen sind nie dabei. Details stehen in der Datenschutzerklärung auf synadata.io</li>
+</ul>
+<h3>Behoben</h3>
+<ul>
+<li>Fenster „Wiedergabe“: ⌥→ und ⌥← wechseln jetzt wirklich zum nächsten und vorherigen Clip. Bisher sprangen sie 5 Sekunden und beendeten die Liste (nur Mac)</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/ruby919191/synadata-desktop-updates/releases/download/v1.0.21/Synadata-Desktop-1.0.21.dmg" type="application/octet-stream" sparkle:edSignature="gSZgT3HePbhRi/YDBy++nemJhyFHCvdDZyG9h7MXbijHkH25NqOeExjhTyKAenxKmB52Jkg9xg9NNmU/bJjdCA==" length="11290181" />
+    </item>
+    <item>
       <title>Version 1.0.20</title>
       <pubDate>Wed, 30 Dec 2026 10:43:02 +0000</pubDate>
       <sparkle:version>169</sparkle:version>
