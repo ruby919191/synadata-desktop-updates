@@ -7,6 +7,28 @@
     <language>de</language>
     <!-- RELEASES -->
     <item>
+      <title>Version 1.0.20</title>
+      <pubDate>Wed, 30 Dec 2026 10:43:02 +0000</pubDate>
+      <sparkle:version>169</sparkle:version>
+      <sparkle:shortVersionString>1.0.20</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Neu</h3>
+<ul>
+<li>Durchsuchen › Synadata: Team-Filter. Team wählen und dazu „Beide Teams“, „Nur dieses Team“ oder „Nur Gegner“, daheim und auswärts zusammen. Zählt nur ein Team, steht jede Kategorie einmal da („PP“ statt „PP For“ und „PP Against“)</li>
+<li>Durchsuchen: Clips laufen in einem eigenen Fenster „Wiedergabe“. Verschieben, gross ziehen, Vollbild mit F, nächster Clip mit ⌥→, schliessen mit Esc. Die Trefferliste bekommt den frei gewordenen Platz</li>
+<li>Durchsuchen › Synadata ist schneller: Team, Spiel und Kategorie anklicken sucht sofort und lädt nur noch die passenden Events statt bis zu 5000</li>
+<li>Clips aus einem anderen Spiel starten schneller: Das Video des markierten Events lädt schon, bevor du es abspielst (nur Mac)</li>
+</ul>
+<h3>Behoben</h3>
+<ul>
+<li>Die Zahlen neben Kategorien und Tags gelten jetzt für die ganze Saison. Vorher zählten nur die ersten 1000 geladenen Events, also rund drei Spiele</li>
+<li>PP, BP, 6v5 und 5v6 anklicken zeigt alle Phasen der Saison, nicht nur die schon geladenen</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/ruby919191/synadata-desktop-updates/releases/download/v1.0.20/Synadata-Desktop-1.0.20.dmg" type="application/octet-stream" sparkle:edSignature="hX4FZTHbUBNHqSqKx+Po8nBU8Z5mWNRN6pKZxkFfvcZ1YBSOCjkGqlweh+3qr9x2ht6PM9vshsBUAkZUw+svAA==" length="11156994" />
+    </item>
+    <item>
       <title>Version 1.0.19</title>
       <pubDate>Sat, 19 Dec 2026 17:38:21 +0000</pubDate>
       <sparkle:version>164</sparkle:version>
