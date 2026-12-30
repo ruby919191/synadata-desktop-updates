@@ -7,6 +7,26 @@
     <language>de</language>
     <!-- RELEASES -->
     <item>
+      <title>Version 1.0.22</title>
+      <pubDate>Wed, 30 Dec 2026 12:43:34 +0000</pubDate>
+      <sparkle:version>178</sparkle:version>
+      <sparkle:shortVersionString>1.0.22</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Neu</h3>
+<ul>
+<li>Auf dem Mac ändert sich in dieser Version nichts, dort gibt es die automatischen Updates schon (nur Mac)</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/ruby919191/synadata-desktop-updates/releases/download/v1.0.22/Synadata-Desktop-1.0.22.dmg" type="application/octet-stream" sparkle:edSignature="WuPeZMRsb01/8KbYZizNRGp19ojuqPCIzmZ2NHFfbW1hWdBTKkGy2UyKiJdjexYsul4C4h64srPWCExrRZYRDg==" length="11290180" />
+    </item>
+    <item>
+      <title>Version 1.0.22 (Windows)</title>
+      <sparkle:version>178</sparkle:version>
+      <sparkle:shortVersionString>1.0.22</sparkle:shortVersionString>
+      <enclosure url="https://github.com/ruby919191/synadata-desktop-updates/releases/download/v1.0.22/Synadata-Desktop-Setup-1.0.22.exe" sparkle:os="windows" type="application/octet-stream" sparkle:edSignature="4vVjxU9RetDoUu3k2YLrLgFiTCxCLpD7ocVmR8pMTXPuK/9dyWk1p3GA50TV6PqzxQGes+sNVzldXFW14E8lDw==" length="125721834" />
+    </item>
+    <item>
       <title>Version 1.0.21</title>
       <pubDate>Wed, 30 Dec 2026 12:18:22 +0000</pubDate>
       <sparkle:version>175</sparkle:version>
