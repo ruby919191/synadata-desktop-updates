@@ -7,6 +7,28 @@
     <language>de</language>
     <!-- RELEASES -->
     <item>
+      <title>Version 1.0.25</title>
+      <pubDate>Thu, 31 Dec 2026 14:06:04 +0000</pubDate>
+      <sparkle:version>187</sparkle:version>
+      <sparkle:shortVersionString>1.0.25</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Neu</h3>
+<ul>
+<li>Bilder gehen jetzt auch in die Cloud: Im Studio fügst du über „Bild“ Fotos, Grafiken oder Taktiktafeln ein. Dein Verein sieht sie auf jedem Mac, im Cockpit und über den geteilten Link. Ohne Internet bleiben sie auf dem Mac und gehen später hoch (nur Mac)</li>
+<li>Studio: Im Ablauf markierst du mehrere Clips mit ⌘-Klick oder ⇧-Klick und verschiebst sie zusammen, mit der Maus oder mit ⌥↑ und ⌥↓. Auch Entfernen gilt für alle markierten, die App fragt vorher nach (nur Mac)</li>
+<li>Daten-Folien sicherst du weiterhin im Paket (nur Mac)</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/ruby919191/synadata-desktop-updates/releases/download/v1.0.25/Synadata-Desktop-1.0.25.dmg" type="application/octet-stream" sparkle:edSignature="11ut0C8YtapzCDAO1w+SQEG7VUPwxaPnw+WCjM04PKdMChilt7eSZ6jyrzo7uHot3KANiGlN/CW9teXGEnyXCQ==" length="12026244" />
+    </item>
+    <item>
+      <title>Version 1.0.25 (Windows)</title>
+      <sparkle:version>187</sparkle:version>
+      <sparkle:shortVersionString>1.0.25</sparkle:shortVersionString>
+      <enclosure url="https://github.com/ruby919191/synadata-desktop-updates/releases/download/v1.0.25/Synadata-Desktop-Setup-1.0.25.exe" sparkle:os="windows" type="application/octet-stream" sparkle:edSignature="7bfL4XrAvhXYVzRE+X7IyTO7mN5sVmk554aX3tVDSDx+D4inQua7giGHNh55XsXrRFEUxN6jh4Mt2ju6mI2ECg==" length="125721981" />
+    </item>
+    <item>
       <title>Version 1.0.24</title>
       <pubDate>Thu, 31 Dec 2026 10:54:14 +0000</pubDate>
       <sparkle:version>184</sparkle:version>
