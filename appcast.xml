@@ -7,6 +7,30 @@
     <language>de</language>
     <!-- RELEASES -->
     <item>
+      <title>Version 1.0.23</title>
+      <pubDate>Thu, 31 Dec 2026 10:15:15 +0000</pubDate>
+      <sparkle:version>181</sparkle:version>
+      <sparkle:shortVersionString>1.0.23</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Neu</h3>
+<ul>
+<li>Präsentationen in der Cloud: Clips aus Synadata-Spielen und Textfolien speichert die App in deinem Verein. Du öffnest sie auf jedem Mac und im Cockpit, dein Team sieht sie auch. Oben im Studio wechselst du zwischen „Meine“, „Team“ und „Paket“ (nur Mac)</li>
+<li>Durchsuchen: Über „Präsentation“ kommen Clips direkt in eine neue oder bestehende Präsentation. Dafür muss kein Paket mehr offen sein (nur Mac)</li>
+<li>Die App sichert von selbst. Ohne Internet bleibt alles auf dem Mac und geht später hoch. Hat jemand anderes dieselbe Präsentation geändert, wird nichts überschrieben: Du sicherst deine Fassung als Kopie oder lädst den neuen Stand (nur Mac)</li>
+<li>„Link kopieren“ im Studio: Wer den Link hat, sieht die Präsentation 5 Tage lang ohne Anmeldung. Deine Referenten-Notizen sind dort nicht zu sehen (nur Mac)</li>
+<li>Bilder und Daten-Folien gehen noch nicht in die Cloud. Dafür sicherst du die Präsentation wie bisher im Paket (nur Mac)</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/ruby919191/synadata-desktop-updates/releases/download/v1.0.23/Synadata-Desktop-1.0.23.dmg" type="application/octet-stream" sparkle:edSignature="5s9R1YbPh7C2TkHrA5wSFtWAdf+hSjrY5othVggnt+0zLLZtsodXQJ4xYtvy+ns9QCSnylMRRyFlvxH7QpudCw==" length="11874314" />
+    </item>
+    <item>
+      <title>Version 1.0.23 (Windows)</title>
+      <sparkle:version>181</sparkle:version>
+      <sparkle:shortVersionString>1.0.23</sparkle:shortVersionString>
+      <enclosure url="https://github.com/ruby919191/synadata-desktop-updates/releases/download/v1.0.23/Synadata-Desktop-Setup-1.0.23.exe" sparkle:os="windows" type="application/octet-stream" sparkle:edSignature="wzGmR8oSdUXDree5HQF7v/Ch0YH6ZkE9umXiWGM7rs3XJRywxqDklRdDU5DEHJ+jNH8BVTPmi1uLd6Ca3h91CQ==" length="125721887" />
+    </item>
+    <item>
       <title>Version 1.0.22</title>
       <pubDate>Wed, 30 Dec 2026 12:43:34 +0000</pubDate>
       <sparkle:version>178</sparkle:version>
